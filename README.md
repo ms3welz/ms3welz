@@ -5,7 +5,7 @@ Hi 👋, I'm Manuel Setyo
 
 </h1>
 
-<p align="center">I'm a passionate developer and designer focusing on <b>Technology</b> (coding for websites and desktop apps) and <b>Design</b> (graphic design & UI/UX). I love building scalable web applications and crafting elegant user experiences, and I'm based in Semarang, Indonesia.</p>
+<p align="center">Developer and designer from Semarang, Indonesia. I build websites and desktop apps, and I work on graphic design and UI/UX.</p>
 
 <div align="center">
 
@@ -14,6 +14,13 @@ Hi 👋, I'm Manuel Setyo
 [![Facebook](https://img.shields.io/badge/-1877F2?style=for-the-badge&logo=facebook&logoColor=white "Facebook")](https://www.facebook.com/profile.php?id=61553844653382)
 
 </div>
+
+### About me
+
+- On the web I work with Laravel, Spring Boot, and Node.js, and store data in PostgreSQL, MySQL, or MariaDB.
+- I make graphics in Photoshop, Illustrator, and Canva.
+- I edit video in Premiere Pro and CapCut.
+- For data work I use Python, Jupyter, and NumPy.
 
 ### 🛠 Languages and Tools
 
